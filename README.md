@@ -11,6 +11,8 @@ De blijvende, ontdubbelde speellijst en downloadinventaris staan lokaal in `D:\P
 
 De start-/stopknoppen staan op het bureaublad in `PS4 Google Drive`. De juiste lokale Games JSON URL staat in `%LOCALAPPDATA%\PS4Drive\PS4-URL.txt`. De pc blijft aan tijdens downloaden/installeren. Google gebruikt een eigen client met beperkte `drive.file`-toegang; de Google-app staat voorlopig in testmodus, wat opnieuw aanmelden kan vereisen. Alleen via deze koppeling aangemaakte Drive-bestanden zijn voor deze beperkte toegang zichtbaar.
 
+Op deze Windows-pc start de privébibliotheek automatisch na aanmelding via `PS4 Drive Library.lnk` in de persoonlijke Opstarten-map. Het privéhulpscript `%LOCALAPPDATA%\PS4Drive\autostart_drive.py` wacht twintig seconden en probeert bij netwerkproblemen maximaal tien minuten opnieuw. Het voorkomt gelijktijdige startpogingen en controleert de aangeboden catalogus. Bij een verlopen Google-aanmelding opent het de normale Google-toestemmingsprocedure; de eigenaar rondt die zelf af, waarna de library start. Dit wijzigt de teststatus van de Google-app niet. De actuele startstatus staat in `autostart-status.json` naast het script; de bureaubladknop gebruikt dezelfde herstelroute. Dit is een start bij Windows-aanmelding, geen service vóór aanmelding.
+
 De persoonlijke inventaris, backups en aanmeldgegevens worden privé bewaard. Deze repository bevat de openbare ontwikkelaarscatalogus en projectdocumentatie.
 
 ## Openbare ontwikkelaarscatalogus
